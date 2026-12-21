@@ -16,7 +16,7 @@ Um harness é o programa que dá "vida" a um agente. Ele é o ambiente onde o ag
 
 *Analogia:* o agente é o mentor e o harness é a sala onde vocês se encontram. O mesmo mentor pode atender em salas diferentes, e é por isso que o DIO Agent funciona em vários harnesses.
 
-Você escolhe um harness no Passo 1 do README.
+O README mostra como rodar este projeto no Hermes.
 
 ## Skill
 
